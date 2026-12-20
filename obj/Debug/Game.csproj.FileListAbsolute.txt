@@ -1,0 +1,13 @@
+E:\OOP Lab\Game\bin\Debug\Game.exe.config
+E:\OOP Lab\Game\bin\Debug\Game.exe
+E:\OOP Lab\Game\bin\Debug\Game.pdb
+E:\OOP Lab\Game\obj\Debug\Game.csproj.AssemblyReference.cache
+E:\OOP Lab\Game\obj\Debug\Game.Form1.resources
+E:\OOP Lab\Game\obj\Debug\Game.Properties.Resources.resources
+E:\OOP Lab\Game\obj\Debug\Game.csproj.GenerateResource.cache
+E:\OOP Lab\Game\obj\Debug\Game.csproj.CoreCompileInputs.cache
+E:\OOP Lab\Game\obj\Debug\Game.exe
+E:\OOP Lab\Game\obj\Debug\Game.pdb
+E:\OOP Lab\Game\bin\Debug\EZInput.dll
+E:\OOP Lab\Game\bin\Debug\EZInput.xml
+E:\OOP Lab\Game\obj\Debug\Game.csproj.Up2Date
